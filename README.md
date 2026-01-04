@@ -38,6 +38,7 @@ Bash
 
 python performance_test.py
 🖼️ Görselleştirme
+![Algoritma Görselleştirmesi](ekran_goruntusu.png)
 Algoritma çalıştıktan sonra, noktaların etrafında oluşan "en küçük dışbükey küme" kırmızı bir hat ile çizilir. Bu, geometrik olarak tüm noktaları kapsayan en gergin lastik bant modeline benzer.
 
 Bu proje eğitim amaçlı geliştirilmiştir.
